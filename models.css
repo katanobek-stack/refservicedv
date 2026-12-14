@@ -1,0 +1,10 @@
+.fleet-link,.fleet-note a{display:inline-block;margin-top:16px;color:var(--cobalt);font-weight:600;text-underline-offset:4px}
+.fleet{padding-block:46px;scroll-margin-top:85px}
+.fleet h2{max-width:920px;font-size:clamp(23px,3vw,42px);line-height:1.24;margin:14px 0}
+.fleet p,.fleet dd{line-height:1.65;color:var(--muted);max-width:76ch}
+.fleet dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:28px 0}
+.fleet dl div{background:#fff;border:1px solid #d8e3eb;border-radius:12px;padding:22px}
+.fleet dt{font-weight:700;font-size:18px}
+.fleet dd{margin:8px 0 0}
+.fleet-note{padding:clamp(18px,3vw,34px);background:#dce9f1;border-radius:12px}
+.fleet-note h3{margin:0 0 10px;font-size:21px}
