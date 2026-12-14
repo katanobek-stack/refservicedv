@@ -66,4 +66,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://refservicedv.ru/knowledge.html</loc></url>
+  <url><loc>https://refservicedv.ru/about.html</loc></url>
+  <url><loc>https://refservicedv.ru/work.html</loc></url>
 </urlset>
