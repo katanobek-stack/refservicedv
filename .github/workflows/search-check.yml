@@ -1,0 +1,17 @@
+name: Search visibility checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/search.cjs
+      - name: Lighthouse SEO
+        run: |
+          python3 -m http.server 8080 --bind 127.0.0.1 &
+          for page in index.html refrigerator-repair.html auto-ac-repair.html knowledge.html; do
+            npx --yes lighthouse@12.8.2 "http://127.0.0.1:8080/$page" --only-categories=seo --chrome-flags="--headless" --output=json --output-path=./report.json
+            node -e "const r=require('./report.json'); console.log(r.finalUrl,r.categories.seo.score);if(r.categories.seo.score<0.9)process.exit(1)"
+          done
