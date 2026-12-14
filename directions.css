@@ -1,0 +1,24 @@
+.hero-lead a{display:block;color:var(--ink);font-weight:600;text-decoration:none;padding:7px 0;border-bottom:1px solid #cddce5}
+.hero-lead a::after{content:" ↗";color:var(--cobalt)}
+.hero-lead a:hover,.hero-lead a:focus-visible{color:var(--cobalt)}
+.core-service{container-type:inline-size;border-top:4px solid var(--cobalt)}
+.core-service .service-card-content{padding:6cqw}
+.core-service h3{font-size:min(6.7cqw,26px);letter-spacing:-.04em}
+.core-service .service-card-media{height:54cqw}
+.core-service[href="refrigerator-manufacturing.html"] img{object-fit:contain}
+.more-title{font-size:clamp(24px,3vw,34px);margin:56px 0 24px}
+.secondary-services .service-card{grid-column:span 6}
+.service-hero-copy{container-type:inline-size}
+.service-hero .service-hero-copy h1{font-size:min(42px,8cqw);letter-spacing:-.045em}
+@media(max-width:850px){
+  .home-studio .hero{overflow-x:clip}
+  .core-service{grid-column:1/-1;display:grid;grid-template-columns:36% 1fr}
+  .core-service .service-card-media{height:100%}
+  .core-service .service-card-content{padding:24px}
+  .core-service h3{font-size:clamp(19px,3.8cqw,25px)}
+}
+@media(max-width:600px){
+  .core-service{display:flex}
+  .core-service .service-card-media{height:52cqw}
+  .core-service h3{font-size:min(6.7cqw,25px)}
+}
